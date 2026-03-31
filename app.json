@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Power Calculate",
+    "slug": "power-calculate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-sqlite"
+    ],
+    "android": {
+      "package": "com.konko.powercalculate",
+      "versionCode": 1
+    }
+  }
+}
